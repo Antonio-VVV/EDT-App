@@ -1,0 +1,25 @@
+.navbar {
+    padding: 10px;
+    background:#222;
+    color: white;
+}
+
+.navbar a{
+    font-size: 1.7rem;
+    color: white;
+    margin-right: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color:rgb(72, 196, 245);
+}
+
+.navbar a.active {
+    color: rgb(72, 196, 245);
+}
+
+.edt {
+    float: right;
+}

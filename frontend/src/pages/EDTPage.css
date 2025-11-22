@@ -1,0 +1,63 @@
+.edtweek-root {
+  padding: 16px;
+  font-family: Arial, sans-serif;
+}
+
+.edtweek-header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  margin-bottom:12px;
+  flex-wrap:wrap;
+}
+.edtweek-header input[type="date"] { padding:6px; margin-left:6px; }
+.edtweek-actions button { margin-left:8px; padding:6px 10px; }
+
+.edtweek-table {
+  border:1px solid #ddd;
+  overflow:auto;
+  background:#fff;
+  padding:8px;
+}
+.edtweek-row { display:flex; }
+.edtweek-row-head { background:#f7f7f7; font-weight:700; border-bottom:1px solid #eee; }
+.edtweek-cell { flex:1; min-width:140px; padding:8px; border-left:1px solid #eee; box-sizing:border-box; }
+.edtweek-cell.left { width:180px; min-width:180px; background:#fafafa; border-right:1px solid #eee; font-weight:700; display:flex; align-items:center; justify-content:center; }
+.edtweek-cell.head { text-align:center; padding:10px; }
+.edtweek-date-small { font-size:12px; color:#666; margin-top:6px; }
+
+.edtweek-entry { background:#fff; border:1px solid #ddd; padding:6px; margin-bottom:6px; border-radius:4px; position:relative; }
+.edtweek-entry-top { font-weight:700; }
+.edtweek-entry-sub { font-size:12px; color:#444; margin-top:4px; }
+.edtweek-entry-actions { position:absolute; top:6px; right:6px; display:flex; gap:6px; }
+.edtweek-entry-actions button { padding:3px 6px; cursor:pointer; }
+
+.edtweek-addsmall { margin-top:6px; }
+.edtweek-addsmall button { padding:4px 8px; cursor:pointer; }
+
+.edtweek-fullnote { margin-top:6px; font-size:12px; color:#999; }
+
+.edtweek-modal-overlay { position:fixed; inset:0; background: rgba(0,0,0,0.4); display:flex; justify-content:center; align-items:center; z-index:2000; }
+.edtweek-modal { background:white; padding:16px; border-radius:8px; width:420px; max-width:95%; box-shadow:0 6px 18px rgba(0,0,0,0.2); }
+.edtweek-modal label { display:block; margin-bottom:8px; font-size:14px; }
+.edtweek-modal input, .edtweek-modal select { width:100%; padding:6px; margin-top:4px; box-sizing:border-box; }
+.edtweek-row-inline { display:flex; gap:8px; }
+.edtweek-row-inline label { flex:1; }
+.edtweek-modal-actions { display:flex; gap:8px; justify-content:flex-end; margin-top:10px; }
+
+/* header ajouté temporairement pour le PDF */
+.edtweek-pdf-header {
+  text-align:center;
+  padding:8px;
+  font-weight:700;
+  border-bottom:1px solid #ddd;
+  margin-bottom:8px;
+}
+
+/* ⭐ Cacher automatiquement TOUS les boutons pendant l'export PDF */
+.hide-actions .edtweek-entry-actions,
+.hide-actions .edtweek-addsmall,
+.hide-actions .edtweek-actions button {
+  display: none !important;
+}
